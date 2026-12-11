@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Font_lttl3-Regular - Font Showcase & Canvas Generator</title>
+    <title>NotoSansLatatalot-Regular - Font Showcase & Canvas Generator</title>
     <style>
         /* -----------------------------------------
          * デザインシステム & 変数定義
@@ -27,8 +27,8 @@
          * Webフォントの読み込み
          * ----------------------------------------- */
         @font-face {
-            font-family: 'Font_lttl3-Regular';
-            src: url('Font_lttl3-Regular.ttf') format('truetype');
+            font-family: 'NotoSansLatatalot-Regular';
+            src: url('NotoSansLatatalot-Regular.ttf') format('truetype');
             font-display: swap;
         }
 
@@ -359,7 +359,7 @@
 
         /* プレビューテキスト */
         .preview-text {
-            font-family: 'Font_lttl3-Regular', sans-serif;
+            font-family: 'NotoSansLatatalot-Regular', sans-serif;
             white-space: pre-wrap; /* 改行を保持 */
             word-break: break-all;
         }
@@ -380,12 +380,12 @@
 <div class="container">
     <!-- 1. ヘッダー・紹介エリア -->
     <header>
-        <h1 class="header-title">Font_lttl3-Regular</h1>
+        <h1 class="header-title">NotoSansLatatalot-Regular</h1>
         <p class="header-desc">
             このフォントは、ラタタラ語の文字を入力するためのフォントです。
         </p>
         <!-- ダウンロード用のリンクを配置 -->
-        <a href="Font_lttl3-Regular.ttf" download="Font_lttl3-Regular.ttf" class="btn btn-primary">
+        <a href="NotoSansLatatalot-Regular.ttf" download="NotoSansLatatalot-Regular.ttf" class="btn btn-primary">
             <!-- ダウンロードSVGアイコン -->
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
             フォントをダウンロード (.ttf)
@@ -485,7 +485,7 @@
     </div>
 
     <footer>
-        <p>&copy; 2026 Font_lttl3-Regular. All Rights Reserved.</p>
+        <p>&copy; 2026 NotoSansLatatalot-Regular. All Rights Reserved.</p>
     </footer>
 </div>
 
@@ -551,7 +551,7 @@
 
         // プレビューテキストのインラインCSSスタイリングを直接変更
         previewText.textContent = text;
-        previewText.style.fontFamily = "'Font_lttl3-Regular', sans-serif";
+        previewText.style.fontFamily = "'NotoSansLatatalot-Regular', sans-serif";
         previewText.style.fontSize = fontSize + 'px';
         previewText.style.letterSpacing = letterSpacing + 'px';
         previewText.style.lineHeight = lineHeight;
@@ -625,7 +625,7 @@
         // --- 測定処理用の一時的なダミーCanvas ---
         const tempCanvas = document.createElement('canvas');
         const tempCtx = tempCanvas.getContext('2d');
-        tempCtx.font = `${fs}px "Font_lttl3-Regular"`;
+        tempCtx.font = `${fs}px "NotoSansLatatalot-Regular"`;
 
         // 複数行のうち「もっとも幅が大きい行」を検出し、その幅をベースにする
         let maxLineWidth = 0;
@@ -661,7 +661,7 @@
 
         // テキスト設定の適用
         ctx.fillStyle = textColor;
-        ctx.font = `${fs}px "Font_lttl3-Regular"`;
+        ctx.font = `${fs}px "NotoSansLatatalot-Regular"`;
         ctx.textBaseline = 'top'; // 計算が容易なように左上をベースラインにする
 
         // 行ごとにテキストを配置設定に合わせて描画
@@ -683,7 +683,7 @@
 
         // 画像データの保存・ダウンロードリンクの発行
         const link = document.createElement('a');
-        link.download = `font_lttl3_preview_${Date.now()}.png`;
+        link.download = `NotoSansLatatalot_preview_${Date.now()}.png`;
         link.href = canvas.toDataURL('image/png');
         link.click();
     }
